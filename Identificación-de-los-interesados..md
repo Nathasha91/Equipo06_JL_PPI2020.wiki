@@ -6,7 +6,7 @@
 * Docentes.
 
 ### Personas interesadas en el sistema:
-* Administradores del sistema (directivos)
+* Administradores del sistema (directivos).
 * Comunidad de la institución educativa javiera londoño.
 
 ### Entidades.
