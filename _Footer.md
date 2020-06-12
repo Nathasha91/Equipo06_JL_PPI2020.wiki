@@ -1,0 +1,2 @@
+# Entre Aulas
+se llama **entre aulas** porque es una plataforma que es desarrollada por estudiantes para la comunidad educativa con el fin de que toda esta se sienta unida e informada a través de la plataforma, tal y como nos sentimos dentro de una aula de clase.
