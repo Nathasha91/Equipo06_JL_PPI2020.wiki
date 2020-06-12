@@ -11,3 +11,5 @@
 
 ### Entidades.
 * Institución Educativa Javiera Londoño.
+
+# Descripción de los Interesados.
