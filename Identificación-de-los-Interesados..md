@@ -11,3 +11,5 @@
 
 ### Entidades.
 * Institución Educativa Javiera Londoño.
+## Descripción de los interesados.
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado1.jpeg)
