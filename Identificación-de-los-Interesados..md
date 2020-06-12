@@ -1,5 +1,3 @@
-# Identificación de los Interesados.
-
 ### Personas que usarán el sistema:
 * Estudiantes.
 * Acudientes.
