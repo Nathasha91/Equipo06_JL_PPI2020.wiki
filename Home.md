@@ -1,6 +1,6 @@
 # _**ENTRE AULAS**_
 
-Debido a la situación que estamos atravesando hemos decidido crear una plataforma que facilite el aprendizaje virtual en la Institución Educativa Javiera Londoño, el nombre de dicha plataforma es "Entres aulas" ya que buscamos ayudar a facilitar la educación virtual tal como lo sería en un aula presencial.
+Debido a la situación que estamos atravesando hemos decidido crear una plataforma que facilite el aprendizaje virtual en la Institución Educativa Javiera Londoño, el nombre de dicha plataforma es "Entres aulas", ya que lo que buscamos es ayudar a facilitar la educación virtual, creando una comodidad y facilidad de aprendizaje como la que encontrábamos dentro de las aulas.
 
 _****Autores:****_
 * Nathasha Caamano Ospina
