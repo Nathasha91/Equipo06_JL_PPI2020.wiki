@@ -103,4 +103,3 @@ Este proyecto nos ayuda a nosotros como estudiantes a hacer un seguimiento más 
 **¿Cuál es su público objetivo (a quién le serviría)?**
 Le serviría a todos en nuestro colegio (I.E. Javiera Londoño).
 
-
