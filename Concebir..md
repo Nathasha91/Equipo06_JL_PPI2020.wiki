@@ -103,16 +103,4 @@ Este proyecto nos ayuda a nosotros como estudiantes a hacer un seguimiento más 
 **¿Cuál es su público objetivo (a quién le serviría)?**
 Le serviría a todos en nuestro colegio (I.E. Javiera Londoño).
 
-### Usuario 4:
 
-**Nombre:**
-**Cargo:**
-**¿Por qué es importante y útil la idea de proyecto?**
-**¿Cuál es su público objetivo (a quién le serviría)?**
-
-### Usuario 5:
-
-**Nombre:**
-**Cargo:**
-**¿Por qué es importante y útil la idea de proyecto?**
-**¿Cuál es su público objetivo (a quién le serviría)?**
