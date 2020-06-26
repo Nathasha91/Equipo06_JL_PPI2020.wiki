@@ -4,13 +4,19 @@
 
 ## Declaración del problema.
 
+
+
 La página utilizada de forma oficial por la Institución Educativa Javiera Londoño no llena las necesidades que esta presenta, esto ocurre porque la página posee funciones netamente básicas, las cuales no logran dar un apoyo real a los problemas tanto de los docentes como de los estudiantes, debido a esto podemos ver como en busca de las herramientas que la página no ofrece van hacia otras webs para suplir dichas necesidades.
 
+
+***
 
 ## Diagrama de Espina de Pescado.
 
 [Diagrama de espina de pescado.](https://drive.google.com/file/d/1V-SCBUnqFYU5r6_LHX7rYpyYNr40HeW4/view?usp=sharing)
 
+
+***
 
 ## Identificación de los Interesados
 
@@ -27,12 +33,16 @@ La página utilizada de forma oficial por la Institución Educativa Javiera Lond
 * Institución Educativa Javiera Londoño.
 
 
+***
+
 ## Descripción de interesados.
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado1.jpeg)
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado2.jpeg)
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado3.jpeg)
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado4.jpeg)
 
+
+***
 
 ## Tablero de Visión.
 
@@ -58,6 +68,8 @@ Es una plataforma institucional para los integrantes de la comunidad educativa, 
 **Beneficios:**
 > > 
 Brindar una experiencia virtual tanto educativa como informativa mucho más completa y accesible para la comunidad en general de la IE Javiera Londoño.
+
+***
 
 ## Validación de Usuarios.
 
