@@ -38,7 +38,7 @@ La página utilizada de forma oficial por la Institución Educativa Javiera Lond
 
 **Visión:**
 
-Es una plataforma institucional para los integrantes de la comunidad educativa, que tiene el propósito llenar las necesidades de este,  debido a la falta de implementos en la página web actual. Entre aulas es un aplicativo web que permite a los docentes, directivos, estudiantes y padres de familia mejorar su experiencia a través de la virtualidad, a diferencia de la plataforma actual esta permitirá una comunicación mucho más fácil entre la comunidad educativa, con la plataforma logramos un espacio para los acudientes, además de información actualizada sobre lo que sucede; es una marca completamente de la Institución Educativa Javiera Londoño hecha desde la institución y para la institución, este aplicativo web ayudará a un mejor manejo de la virtualidad por parte de los integrantes de la institución educativa.
+Es una plataforma institucional para los integrantes de la comunidad educativa, que tiene el propósito de llenar las necesidades de estos,  debido a la falta de implementos en la página web actual. Entre aulas es un aplicativo web que permite a los docentes, directivos, estudiantes y padres de familia mejorar su experiencia a través de la virtualidad, a diferencia de la plataforma actual esta permitirá una comunicación mucho más fácil entre la comunidad educativa, con la plataforma logramos un espacio para los acudientes, además de información actualizada sobre lo que sucede; es una marca completamente de la Institución Educativa Javiera Londoño hecha desde la institución y para la institución, este aplicativo web ayudará a un mejor manejo de la virtualidad por parte de los integrantes de la institución educativa.
 
 **Interesados:**
 * Comunidad administrativa de la Institución Educativa Javiera Londoño.
@@ -92,14 +92,14 @@ A toda la comunidad estudiantil, docentes,sector administrativo y acudientes o t
 ### Usuario 3:
 
 **Nombre:**
-Maria Camila Fernández Zapata.
+Maria Paulina Moncada Ruiz.
 
 **Cargo:**
 Estudiante.
 
 **¿Por qué es importante y útil la idea de proyecto?**
-Este proyecto nos ayuda a nosotros como estudiantes a hacer un seguimiento más efectivo de nuestro proceso educativo, esto porque simplifica el proceso y evita confusiones.
+La idea me parece importante, porque en una institución educativa tan grande, es bueno tener una plataforma accesible tanto para los docentes y estudiantes, como para los acudientes, además este proyecto nos ayuda a nosotros como estudiantes y a nuestros acudientes a poder realizar un seguimiento más efectivo y completo de nuestro proceso educativo.
 
 **¿Cuál es su público objetivo (a quién le serviría)?**
-Le serviría a todos en nuestro colegio (I.E. Javiera Londoño).
+Le serviría a todos en la comunidad educativa, pero yo creo que el proyecto favorecería mucho más a los acudientes porque así tendrían más control o información de lo que está pasando en el colegio de sus hijos
 
