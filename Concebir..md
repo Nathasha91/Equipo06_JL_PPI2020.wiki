@@ -59,4 +59,60 @@ Es una plataforma institucional para los integrantes de la comunidad educativa, 
 > > 
 Brindar una experiencia virtual tanto educativa como informativa mucho más completa y accesible para la comunidad en general de la IE Javiera Londoño.
 
+## Validación de Usuarios.
 
+### Usuario 1:
+
+**Nombre:**
+Ednivora Ospina Loaiza.
+
+**Cargo:**
+Acudiente.
+
+**¿Por qué es importante y útil la idea de proyecto?**
+El proyecto nos permite informarnos referente a el proceso de nuestros hijos de forma más exacta.
+
+**¿Cuál es su público objetivo (a quién le serviría)?**
+A toda la comunidad educativa.
+
+### Usuario 2:
+
+**Nombre:**
+Paula Hernandez.
+
+**Cargo:**
+Acudiente.
+
+**¿Por qué es importante y útil la idea de proyecto?**
+Porque ayuda a desarrollar las capacidades y habilidades de los estudiantes, además de atender a las necesidades particulares de la institución y ser de gran ayuda para los acudientes al buscar o requerir información general de la institución y del estudiante en particular.
+
+**¿Cuál es su público objetivo (a quién le serviría)?**
+A toda la comunidad estudiantil, docentes,sector administrativo y acudientes o todo aquél que esté interesado en información referente a la institución.
+
+### Usuario 3:
+
+**Nombre:**
+Maria Camila Fernández Zapata.
+
+**Cargo:**
+Estudiante.
+
+**¿Por qué es importante y útil la idea de proyecto?**
+Este proyecto nos ayuda a nosotros como estudiantes a hacer un seguimiento más efectivo de nuestro proceso educativo, esto porque simplifica el proceso y evita confusiones.
+
+**¿Cuál es su público objetivo (a quién le serviría)?**
+Le serviría a todos en nuestro colegio (I.E. Javiera Londoño).
+
+### Usuario 4:
+
+**Nombre:**
+**Cargo:**
+**¿Por qué es importante y útil la idea de proyecto?**
+**¿Cuál es su público objetivo (a quién le serviría)?**
+
+### Usuario 5:
+
+**Nombre:**
+**Cargo:**
+**¿Por qué es importante y útil la idea de proyecto?**
+**¿Cuál es su público objetivo (a quién le serviría)?**
