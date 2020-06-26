@@ -101,5 +101,18 @@ Estudiante.
 La idea me parece importante, porque en una institución educativa tan grande, es bueno tener una plataforma accesible tanto para los docentes y estudiantes, como para los acudientes, además este proyecto nos ayuda a nosotros como estudiantes y a nuestros acudientes a poder realizar un seguimiento más efectivo y completo de nuestro proceso educativo.
 
 **¿Cuál es su público objetivo (a quién le serviría)?**
-Le serviría a todos en la comunidad educativa, pero yo creo que el proyecto favorecería mucho más a los acudientes porque así tendrían más control o información de lo que está pasando en el colegio de sus hijos
+Le serviría a todos en la comunidad educativa, pero yo creo que el proyecto favorecería mucho más a los acudientes porque así tendrían más control o información de lo que está pasando en el colegio de sus hijos.
 
+### Usuario 4:
+
+**Nombre:**
+Diana patricia Mosquera Diaz.
+
+**Cargo:**
+Docente.
+
+**¿Por qué es importante y útil la idea de proyecto?**
+Para mantener la comunidad educativa informada de todos los procesos realizado en la institución.
+
+**¿Cuál es su público objetivo (a quién le serviría)?**
+Va dirigido a la comunidad educativa Javiera Londoño y al público en general.
