@@ -5,8 +5,7 @@
 ## Declaración del problema.
 
 
-
-La página utilizada de forma oficial por la Institución Educativa Javiera Londoño no llena las necesidades que esta presenta, esto ocurre porque la página posee funciones netamente básicas, las cuales no logran dar un apoyo real a los problemas tanto de los docentes como de los estudiantes, debido a esto podemos ver como en busca de las herramientas que la página no ofrece van hacia otras webs para suplir dichas necesidades.
+La página utilizada de forma oficial por la Institución Educativa Javiera Londoño no llena las necesidades que esta presenta, esto ocurre porque la página posee funciones netamente básicas, los problemas que encontramos en la página actual son demasiados en comparación a las necesidades que esta cumple, está la incapacidad de comunicación estudiante-profesor o la dificultad a la hora de ver y presentar trabajos mediante la página, por dar algunos ejemplos, pero no es sólo eso, acceder a la propia página resulta difícil gracias a su mal diseño y complejidad, por esto acuden a otras páginas para suplir las necesidades ya mencionadas, pero esto también resulta en un problema para los estudiantes ya que entre tantas páginas el proceso se vuelve confuso y da pie a diferentes errores.
 
 
 ***
