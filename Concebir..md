@@ -127,3 +127,17 @@ Para mantener la comunidad educativa informada de todos los procesos realizado e
 
 **¿Cuál es su público objetivo (a quién le serviría)?**
 Va dirigido a la comunidad educativa Javiera Londoño y al público en general.
+
+### Usuario 5:
+
+**Nombre:**
+Mauricio Melo Rosas.
+
+**Cargo:**
+Docente.
+
+**¿Por qué es importante y útil la idea de proyecto?**
+Ayuda a dar un mayor orden al proceso educativo dentro de las circunstancias actuales, favoreciendo a toda la comunidad en general.
+
+**¿Cuál es su público objetivo (a quién le serviría)?**
+Le sirve a toda la institución, es útil para todos dentro de la I.E. Javiera Londoño.
