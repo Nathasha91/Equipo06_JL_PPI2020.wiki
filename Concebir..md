@@ -12,7 +12,7 @@ La página utilizada de forma oficial por la Institución Educativa Javiera Lond
 
 ## Diagrama de Espina de Pescado.
 
-[Diagrama de espina de pescado.](https://drive.google.com/file/d/1V-SCBUnqFYU5r6_LHX7rYpyYNr40HeW4/view?usp=sharing)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/Diagrama%20de%20Espina%20de%20Pescado.jpg)
 
 
 ***
