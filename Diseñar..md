@@ -10,3 +10,11 @@
 ## Historias de Usuario y Criterios de Aceptación.
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historia%20de%20usuario%201.jpeg)
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historia%20de%20usuario%202.jpeg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historia%20de%20usuario%203.jpeg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historias%20de%20usuario%204.jpeg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historia%20de%20usuario%205.jpeg)
+
+***
+
+## Mapa de Historia de Usuario.
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/mapa%20de%20historia%20de%20usuario.jpeg)
