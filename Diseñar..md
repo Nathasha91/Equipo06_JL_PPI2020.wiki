@@ -1,4 +1,4 @@
-# Entre Aulas: Diseñar.
+# Entre Aulas.
 
 ## Prototipo.
 
