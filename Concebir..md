@@ -1,5 +1,10 @@
 # Entre Aulas.
 
+***
+
+## Diagrama de Espina de Pescado.
+
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/Diagrama%20de%20Espina%20de%20Pescado.jpg)
 
 
 ## Declaración del problema.
@@ -7,12 +12,6 @@
 
 La página utilizada de forma oficial por la Institución Educativa Javiera Londoño no llena las necesidades que esta presenta, esto ocurre porque la página posee funciones netamente básicas, los problemas que encontramos en la página actual son demasiados en comparación a las necesidades que esta cumple, está la incapacidad de comunicación estudiante-profesor o la dificultad a la hora de ver y presentar trabajos mediante la página, por dar algunos ejemplos, pero no es sólo eso, acceder a la propia página resulta difícil gracias a su mal diseño y complejidad, por esto acuden a otras páginas para suplir las necesidades ya mencionadas, pero esto también resulta en un problema para los estudiantes ya que entre tantas páginas el proceso se vuelve confuso y da pie a diferentes errores.
 
-
-***
-
-## Diagrama de Espina de Pescado.
-
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/Diagrama%20de%20Espina%20de%20Pescado.jpg)
 
 
 ***
