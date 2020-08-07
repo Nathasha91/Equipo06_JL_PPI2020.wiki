@@ -18,3 +18,4 @@
 
 ## Mapa de Historia de Usuario.
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/mapa%20de%20historia%20de%20usuario.jpeg)
+[Mapa de uistorias de usuarios.](https://docs.google.com/presentation/d/1FQw1YpuJDVa5BDn866LX891pjeWa0TOIdjgQxPZByZU/edit?usp=sharing)
