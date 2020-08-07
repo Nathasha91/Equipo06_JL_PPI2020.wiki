@@ -1,11 +1,10 @@
 # Entre Aulas.
 
-***
-
 ## Diagrama de Espina de Pescado.
 
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/Diagrama%20de%20Espina%20de%20Pescado.jpg)
 
+***
 
 ## Declaración del problema.
 
