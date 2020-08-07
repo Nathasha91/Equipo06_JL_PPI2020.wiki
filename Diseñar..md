@@ -2,7 +2,7 @@
 
 ## Prototipo de Baja Fidelidad.
 
-[Prototipo.](https://marvelappp.com/prototype/ei444h87ce)
+[Prototipo.](https://marvelapp.com/prototype/ei444h87ce)
 
 
 ***
