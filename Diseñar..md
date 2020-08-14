@@ -8,11 +8,10 @@
 ***
 
 ## Historias de Usuario y Criterios de Aceptación.
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historia%20de%20usuario%201.jpeg)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historia%20de%20usuario%202.jpeg)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historia%20de%20usuario%203.jpeg)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historias%20de%20usuario%204.jpeg)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/historia%20de%20usuario%205.jpeg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/1.1.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/2.2.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/3.3.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/4.4.png)
 
 ***
 
