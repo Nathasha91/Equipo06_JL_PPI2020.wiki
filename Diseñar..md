@@ -31,4 +31,8 @@
 ***
 
 ## Validación de Usuarios.
-# Usuario 1
+# Usuario 1:
+**Nombre:** Paula Andrea Hernández Herrera.
+**Cargo:** Acudiente.
+**¿Es clara la forma como el prototipo soluciona el problema?:** Si, porque nos muestra las funciones que tiene cada usuario.
+**¿Qué sugerencias tiene?¿Es fácil de usar?:**Sugerencias ninguna y si es fácil de usar el prototipo.
