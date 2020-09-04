@@ -101,7 +101,7 @@ A toda la comunidad estudiantil, docentes,sector administrativo y acudientes o t
 ### Usuario 3:
 
 **Nombre:**
-Maria Paulina Moncada Ruiz.
+Alisson Ximena Rios Rivas.
 
 **Cargo:**
 Estudiante.
