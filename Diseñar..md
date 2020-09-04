@@ -2,7 +2,7 @@
 
 ## Prototipo de Baja Fidelidad.
 
-[Prototipo.](https://marvelapp.com/prototype/ei444h87ce)
+[Prototipo.](https://marvelapp.com/prototype/efehbd7)
 
 
 ***
@@ -27,3 +27,7 @@
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/docente2.png)
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/acudiente.png)
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/directivos.png)
+
+***
+
+## Validación de Usuarios.
