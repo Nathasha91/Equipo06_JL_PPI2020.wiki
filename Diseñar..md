@@ -66,7 +66,7 @@ Realmente si porque es un excelente aplicativo ya que el suple la mayoría de la
 
 **¿Qué sugerencias tiene?¿Es fácil de usar?:**
 
-Mi sugerencia es que busquen que este aplicativo sea asequible  a todos los aparatos móviles 
+Mi sugerencia es que busquen que este aplicativo sea asequible  a todos los aparatos móviles.
 
 Sí pero también podrían implementar su forma de uso para aquellos usuarios que sean pequeños o grandes.
 
