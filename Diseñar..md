@@ -49,3 +49,24 @@ Si, porque nos muestra las funciones que tiene cada usuario.
 **¿Qué sugerencias tiene?¿Es fácil de usar?:**
 
  Sugerencias ninguna y si es fácil de usar el prototipo.
+
+### Usuario 2:
+
+**Nombre:**
+
+ Alisson Ximena Rios Rivas
+
+**Cargo:** 
+
+Estudiante.
+
+**¿Es clara la forma como el prototipo soluciona el problema?:** 
+
+Realmente si porque es un excelente aplicativo ya que el suple la mayoría de las necesidades, no solo de docentes si no también de los estudiantes.
+
+**¿Qué sugerencias tiene?¿Es fácil de usar?:**
+
+Mi sugerencia es que busquen que este aplicativo sea asequible  a todos los aparatos móviles 
+
+Sí pero también podrían implementar su forma de uso para aquellos usuarios que sean pequeños o grandes.
+
