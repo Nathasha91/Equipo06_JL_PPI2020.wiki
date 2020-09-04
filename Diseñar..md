@@ -1,6 +1,6 @@
 # Entre Aulas.
 
-## Prototipo de Baja Fidelidad.
+## Prototipo de Alta Fidelidad.
 
 [Prototipo.](https://marvelapp.com/prototype/efehbd7)
 
