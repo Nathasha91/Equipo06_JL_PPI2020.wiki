@@ -1,4 +1,4 @@
-# Implementar.
+# Entre Aulas.
 ## Modelo de entidad relacional.
 ***
 ## Diseño frontend.
