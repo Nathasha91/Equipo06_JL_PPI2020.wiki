@@ -8,25 +8,25 @@
 ***
 
 ## Historias de Usuario y Criterios de Aceptación.
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/1.1.png)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/2.2.png)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/3.3.png)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/4.4.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/1.1.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/2.2.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/3.3.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/4.4.png)
 
 ***
 
 ## Mapa de Historia de Usuario.
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/mapa%20de%20historia%20de%20usuario.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/mapa%20de%20historia%20de%20usuario.png)
 
 [Mapa de uistorias de usuarios.](https://docs.google.com/presentation/d/1FQw1YpuJDVa5BDn866LX891pjeWa0TOIdjgQxPZByZU/edit?usp=sharing)
 
 ***
 ## Flujo de Tareas de Historia de Usuario.
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/estudiante.png)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/docente.png)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/docente2.png)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/acudiente.png)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/directivos.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/estudiante.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/docente.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/docente2.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/acudiente.png)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/directivos.png)
 
 ***
 
