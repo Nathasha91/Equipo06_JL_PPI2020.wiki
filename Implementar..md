@@ -1,6 +1,8 @@
 # Entre Aulas.
 ## Modelo de entidad relacional.
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/Modelo.jpg)
+***
+## Modelo relacional.
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/Modelo%20relacional.jpg)
 ***
 ## Diseño frontend.
