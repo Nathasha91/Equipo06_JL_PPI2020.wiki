@@ -2,7 +2,7 @@
 
 ## Diagrama de Espina de Pescado.
 
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/Diagrama%20de%20Espina%20de%20Pescado.jpg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/Diagrama%20de%20Espina%20de%20Pescado.jpg)
 
 ***
 
@@ -33,10 +33,10 @@ La página utilizada de forma oficial por la Institución Educativa Javiera Lond
 ***
 
 ## Descripción de interesados.
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado1.jpeg)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado2.jpeg)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado3.jpeg)
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/interesado4.jpeg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/interesado1.jpeg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/interesado2.jpeg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/interesado3.jpeg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/interesado4.jpeg)
 
 
 ***
