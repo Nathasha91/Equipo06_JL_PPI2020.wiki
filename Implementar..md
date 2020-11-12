@@ -3,7 +3,7 @@
 ![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/Modelo.jpg)
 ***
 ## Modelo relacional.
-![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/Modelo%20relacional%20(1).jpg)
+![](https://github.com/Nathasha91/Equipo06_JL_PPI2020/blob/master/imagenesC1-2/Modelo%20relacional%20(2).jpg)
 ***
 ## Inventario de servicios.
 [Servicios de Backend.](https://docs.google.com/document/d/1u1hPCcKYStvnYy-tluE1RSLg8VR00hx2p-KEWLWR4Ps/edit?usp=sharing)
